@@ -1,0 +1,5 @@
+[tools]
+python = "3.13.11"
+
+[env]
+_.python.venv = ".venv"

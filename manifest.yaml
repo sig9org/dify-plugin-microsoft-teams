@@ -1,0 +1,39 @@
+version: 0.0.1
+type: plugin
+author: sig9org
+name: microsoft-teams
+label:
+  en_US: Microsoft Teams
+  ja_JP: Microsoft Teams
+  pt_BR: Microsoft Teams
+  zh_Hans: Microsoft Teams
+description:
+  en_US: Notify Microsoft Teams from Dify
+  ja_JP: DifyからMicrosoft Teamsへ通知します。
+  pt_BR: Notificar o Microsoft Teams a partir do Dify
+  zh_Hans: 从Dify向Microsoft Teams发送通知
+icon: icon.svg
+icon_dark: icon-dark.svg
+resource:
+  memory: 1048576
+  permission: {}
+plugins:
+  tools:
+    - provider/microsoft-teams.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.13"
+    entrypoint: main
+  minimum_dify_version: null
+created_at: 2025-12-26T22:56:10.337679+09:00
+privacy: PRIVACY.md
+repo: https://github.com/sig9org/dify-plugin-microsoft-teams
+verified: false
+tags:
+  - social
+  - productivity

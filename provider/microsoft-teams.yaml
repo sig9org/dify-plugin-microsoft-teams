@@ -1,0 +1,22 @@
+identity:
+  author: "sig9org"
+  name: "microsoft-teams"
+  label:
+    en_US: "Microsoft Teams"
+    ja_JP: "Microsoft Teams"
+    pt_BR: "Microsoft Teams"
+    zh_Hans: "Microsoft Teams"
+  description:
+    en_US: "Send a message to Microsoft Teams."
+    ja_JP: "Microsoft Teamsへメッセージを送信します。"
+    pt_BR: "Envie uma mensagem para o Microsoft Teams."
+    zh_Hans: "向Microsoft Teams发送消息。"
+  icon: "icon.svg"
+  tags:
+    - social
+    - productivity
+tools:
+  - tools/microsoft-teams.yaml
+extra:
+  python:
+    source: provider/microsoft-teams.py

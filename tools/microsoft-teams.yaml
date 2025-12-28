@@ -1,0 +1,110 @@
+identity:
+  name: "microsoft-teams"
+  author: "sig9org"
+  label:
+    en_US: "Microsoft Teams"
+    ja_JP: "Microsoft Teams"
+    pt_BR: "Microsoft Teams"
+    zh_Hans: "Microsoft Teams"
+description:
+  human:
+    en_US: "Send a message to Microsoft Teams."
+    ja_JP: "Microsoft Teamsへメッセージを送信します。"
+    pt_BR: "Envie uma mensagem para o Microsoft Teams."
+    zh_Hans: "向Microsoft Teams发送消息。"
+  llm: "Send a message to Microsoft Teams."
+parameters:
+  - name: url
+    type: string
+    required: true
+    label:
+      en_US: "URL"
+      ja_JP: "URL"
+      pt_BR: "URL"
+      zh_Hans: "URL"
+    human_description:
+      en_US: "Please specify the notification URL."
+      ja_JP: "通知先のURLを指定してください。"
+      pt_BR: "Especifique o URL para notificações."
+      zh_Hans: "请指定通知目标的URL。"
+    form: form
+    llm_description: "Please specify the notification URL."
+  - name: subject
+    type: string
+    required: false
+    label:
+      en_US: "Subject"
+      ja_JP: "件名"
+      pt_BR: "Assunto"
+      zh_Hans: "件名"
+    human_description:
+      en_US: "Please specify the subject of the message."
+      ja_JP: "メッセージの件名を指定してください。"
+      pt_BR: "Especifique o assunto da mensagem."
+      zh_Hans: "请指定邮件的主题。"
+    form: form
+    llm_description: "Please specify the subject of the message."
+  - name: body
+    type: string
+    required: false
+    label:
+      en_US: "Main text"
+      ja_JP: "本文"
+      pt_BR: "Mensagem enviada"
+      zh_Hans: "正文"
+    human_description:
+      en_US: "Please specify the message body."
+      ja_JP: "メッセージの本文を指定してください。"
+      pt_BR: "Especifique o corpo da mensagem."
+      zh_Hans: "请指定消息正文。"
+    form: form
+    llm_description: "Please specify the message body."
+  - name: mentioned_user
+    type: string
+    required: false
+    label:
+      en_US: "Mentioned user"
+      ja_JP: "メンション先ユーザ"
+      pt_BR: "Nome de usuário ao mencionar"
+      zh_Hans: "提及时的用户名"
+    human_description:
+      en_US: "Specify the username to mention when sending the message. Omitting this will not mention the user."
+      ja_JP: "メッセージ送信時にメンションするユーザ名を指定します。省略するとメンションしません。"
+      pt_BR: "Especifique o nome de usuário a ser mencionado ao enviar a mensagem. Se omitir essa informação, o usuário não será mencionado."
+      zh_Hans: "发送消息时指定要提及的用户名。省略则不进行提及。"
+    form: form
+    llm_description: "Specify the username to mention when sending the message. Omitting this will not mention the user."
+  - name: mentioned_address
+    type: string
+    required: false
+    label:
+      en_US: "Mentioned Address"
+      ja_JP: "メンション先アドレス"
+      pt_BR: "Endereço mencionado"
+      zh_Hans: "提及对象地址"
+    human_description:
+      en_US: "Specify the address to mention when sending a message. Omitting this will not mention the address."
+      ja_JP: "メッセージ送信時にメンションするアドレスを指定します。省略するとメンションしません。"
+      pt_BR: "Especifique o endereço a ser mencionado ao enviar a mensagem. Se omitir essa informação, o endereço não será mencionado."
+      zh_Hans: "发送消息时指定提及的地址。省略则不进行提及。"
+    form: form
+    llm_description: "Specify the address to mention when sending a message. Omitting this will not mention the address."
+  - name: exit_on_error
+    type: boolean
+    default: true
+    required: true
+    label:
+      en_US: "Exit on error"
+      ja_JP: "エラー時に終了する"
+      pt_BR: "Sair em caso de erro"
+      zh_Hans: "出错时退出"
+    human_description:
+      en_US: "Terminates when a message sending error occurs. When disabled, processing continues even if an error occurs."
+      ja_JP: "メッセージの送信エラー時に終了します。無効時はエラーが発生しても処理を継続します。"
+      pt_BR: "O processo é encerrado quando ocorre um erro na transmissão da mensagem. Quando desativado, o processamento continua mesmo que ocorra um erro."
+      zh_Hans: "消息发送失败时终止程序。禁用此选项时，即使发生错误仍继续处理。"
+    form: form
+    llm_description: "Terminates when a message sending error occurs. When disabled, processing continues even if an error occurs."
+extra:
+  python:
+    source: tools/microsoft-teams.py

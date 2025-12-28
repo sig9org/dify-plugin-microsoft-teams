@@ -1,0 +1,24 @@
+version: "3"
+
+tasks:
+  default:
+    cmds:
+      - task --list
+
+  debug:
+    aliases: [d]
+    desc: Debug
+    cmds:
+      - python -m main
+
+  package:
+    aliases: [p]
+    desc: Package
+    cmds:
+      - dify plugin package ./ -o ~/Desktop/microsoft-teams.difypkg
+
+  test:
+    aliases: [t]
+    desc: Test
+    cmds:
+      - python tests/test.py
