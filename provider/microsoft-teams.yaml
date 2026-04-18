@@ -17,6 +17,7 @@ identity:
     - productivity
 tools:
   - tools/microsoft-teams.yaml
+  - tools/microsoft-teams-multi-mention.yaml
 extra:
   python:
     source: provider/microsoft-teams.py
